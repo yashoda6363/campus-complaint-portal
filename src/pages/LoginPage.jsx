@@ -115,7 +115,7 @@ export default function LoginPage({ onLogin, onOpenSettings }) {
               letterSpacing: '-0.02em',
             }}
           >
-            Easy Campus{' '}
+            VVCE{' '}
             <span
               style={{
                 background: 'linear-gradient(135deg, #38bdf8, #a855f7)',
@@ -123,7 +123,7 @@ export default function LoginPage({ onLogin, onOpenSettings }) {
                 WebkitTextFillColor: 'transparent',
               }}
             >
-              Complaint & Safety Check
+              Smart Campus-360
             </span>
           </h1>
 
